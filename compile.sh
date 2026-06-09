@@ -1,0 +1,1 @@
+g++ src/*.cpp src/*.hpp -o game -lSDL3 -lm && ./game
